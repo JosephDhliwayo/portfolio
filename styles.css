@@ -540,3 +540,20 @@ a:hover .mini-grid img:nth-child(even) { transform: translateY(4px) rotate(1deg)
 @media (max-width: 760px) {
   .cv-card { grid-column: span 12; }
 }
+
+/* Award: Pekugara, Zimbabwe ICT Excellence Awards */
+.award { grid-column: span 12; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; align-items: center; scroll-margin-top: 24px; }
+.award-img { display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+.award-img img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .6s var(--ease); }
+.award-img:hover img { transform: scale(1.03); }
+.award-body { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.award-body .label { display: flex; align-items: center; gap: 10px; }
+.award-icon svg { width: 20px; height: 20px; display: block; color: var(--accent); }
+.award-body h2 { font: 800 clamp(24px, 2.4vw, 36px)/1.2 var(--display); letter-spacing: -.015em; margin: 0; text-wrap: balance; }
+.award-body p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 60ch; }
+.award-pill { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; padding: 8px 14px; border: 1px solid var(--accent-line); border-radius: 999px; color: var(--accent); font-weight: 600; font-size: 14px; text-decoration: none; transition: background .3s var(--ease); }
+.award-pill svg { width: 16px; height: 16px; flex: none; }
+.award-pill:hover { background: var(--cta-tint); }
+@media (max-width: 900px) {
+  .award { grid-template-columns: 1fr; gap: 22px; }
+}
